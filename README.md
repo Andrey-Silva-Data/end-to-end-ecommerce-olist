@@ -66,26 +66,30 @@ Page,Focus,Key Visuals & SQL Views
 
 ## 📊 Dashboard Preview (5 Pages)
 
+## 📊 Dashboard Preview (5 Pages)
+
 **1. Executive Overview**
-  https://github.com/Andrey-Silva-Data/end-to-end-ecommerce-olist/blob/main/docs/dashboard/1.%20executive%20overview.png
+![Executive Overview](docs/dashboards/1.%20executive%20overview.png)
 
 Built in **Power BI Desktop** using a custom 16:9 layout, Navy Blue (`#112D4E`) and Vibrant Orange (`#F26419`) palette, and pre-calculated SQL views from the `dw_en` schema.
 
 <details>
-  <summary><b>Click to view Dashboard Screenshots</b></summary>
-  <br>
- 
-  **2. Commercial & Seasonality**
-  !(docs/dashboards/2. comercial e season.png)
+<summary><b>Click to view Dashboard Screenshots</b></summary>
 
-  **3. Category & Financial**
-  ![Category & Financial](docs/dashboards/3. category e financial.png)
+**2. Commercial & Seasonality**
+![Commercial & Seasonality](docs/dashboards/2.%20comercial%20e%20season.png)
 
-  **4. Customer & Geography**
-  ![Customer & Geography](docs/dashboards/4. customer e geography.png)
+**3. Category & Financial**
+![Category & Financial](docs/dashboards/3.%20category%20e%20financial.png)
 
-  **5. Logistics & Satisfaction**
-  ![Logistics & Satisfaction](docs/dashboards/5. logistics e satisfaction.png)
+**4. Customer & Geography**
+![Customer & Geography](docs/dashboards/4.%20customer%20e%20geography.png)
+
+**5. Logistics & Satisfaction**
+![Logistics & Satisfaction](docs/dashboards/5.%20logistics%20e%20satisfaction.png)
+
+</details>
+
 
 </details>
 
