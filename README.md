@@ -66,10 +66,8 @@ Page,Focus,Key Visuals & SQL Views
 
 ## 📊 Dashboard Preview (5 Pages)
 
-## 📊 Dashboard Preview (5 Pages)
-
 **1. Executive Overview**
-![Executive Overview](docs/dashboards/1.%20executive%20overview.png)
+![Executive Overview](docs/dashboard/1.%20executive%20overview.png)
 
 Built in **Power BI Desktop** using a custom 16:9 layout, Navy Blue (`#112D4E`) and Vibrant Orange (`#F26419`) palette, and pre-calculated SQL views from the `dw_en` schema.
 
@@ -77,19 +75,16 @@ Built in **Power BI Desktop** using a custom 16:9 layout, Navy Blue (`#112D4E`) 
 <summary><b>Click to view Dashboard Screenshots</b></summary>
 
 **2. Commercial & Seasonality**
-![Commercial & Seasonality](docs/dashboards/2.%20comercial%20e%20season.png)
+![Commercial & Seasonality](docs/dashboard/2.%20comercial%20e%20season.png)
 
 **3. Category & Financial**
-![Category & Financial](docs/dashboards/3.%20category%20e%20financial.png)
+![Category & Financial](docs/dashboard/3.%20category%20e%20financial.png)
 
 **4. Customer & Geography**
-![Customer & Geography](docs/dashboards/4.%20customer%20e%20geography.png)
+![Customer & Geography](docs/dashboard/4.%20customer%20e%20geography.png)
 
 **5. Logistics & Satisfaction**
-![Logistics & Satisfaction](docs/dashboards/5.%20logistics%20e%20satisfaction.png)
-
-</details>
-
+![Logistics & Satisfaction](docs/dashboard/5.%20logistics%20e%20satisfaction.png)
 
 </details>
 
