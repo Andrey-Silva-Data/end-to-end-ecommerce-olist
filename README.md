@@ -44,16 +44,24 @@ BI & Visualization: Power BI Desktop (Custom 16:9 UI, Navy Blue #112D4E & Vibran
 Dev Tools: VS Code, Jupyter Notebooks, Git / GitHub
 
 📊 Dashboard Structure (5 Pages)
-Page	Focus	Key Visuals & SQL Views
-1. Executive Overview	High-level KPIs & business health	5 KPI Cards (dw_en.vw_kpi_executive_cards), Sales Trend, Top 5 Categories, Payment Methods, Annual Revenue & YoY Growth, Brazil State Map, Delivery Delay Impact
----
-2. Commercial & Seasonality	Revenue trends & ordering patterns	Monthly performance, order status summary, seasonality & weekday patterns
----
-3. Category & Financial	Product mix & payment behavior	Top categories, ABC/Pareto curve (vw_str_category_abc_pareto), installments & payment share
----
-4. Customer & Geography	Regional concentration & retention	Brazil choropleth map (vw_cli_regional_performance), customer retention summary
----
-5. Logistics & Satisfaction	Delivery SLA & customer reviews	Route SLA breakdown, Seller Dispatch SLA vs. Volume, On-Time Delivery %, CSAT & review score impact
+
+
+Page,Focus,Key Visuals & SQL Views
+
+1. Executive Overview,High-level KPIs & business health,"5 KPI Cards (dw_en.vw_kpi_executive_cards), Sales Trend, Top 5 Categories, Payment Methods, Annual Revenue & YoY Growth, Brazil State Map, Delivery Delay Impact"
+
+
+2. Commercial & Seasonality,Revenue trends & ordering patterns,"Monthly performance, order status summary, seasonality & weekday patterns"
+
+
+3. Category & Financial,Product mix & payment behavior,"Top ca
+
+
+4. Customer & Geography,Regional concentration & retention,"Brazil choropleth map (vw_cli_regional_performance), customer retention summary"
+
+
+5. Logistics & Satisfaction,Delivery SLA & customer reviews,"Route SLA breakdown, Seller Dispatch SLA vs. Volume, On-Time Delivery %, CSAT & review score impact"
+
 ---
 
 ## 📊 Dashboard Preview (5 Pages)
@@ -67,9 +75,8 @@ Built in **Power BI Desktop** using a custom 16:9 layout, Navy Blue (`#112D4E`) 
   <summary><b>Click to view Dashboard Screenshots</b></summary>
   <br>
  
-
   **2. Commercial & Seasonality**
-  ![Commercial & Seasonality](docs/dashboards/2. comercial e season.png)
+  !(docs/dashboards/2. comercial e season.png)
 
   **3. Category & Financial**
   ![Category & Financial](docs/dashboards/3. category e financial.png)
