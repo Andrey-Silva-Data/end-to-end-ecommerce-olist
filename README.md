@@ -67,7 +67,7 @@ Page,Focus,Key Visuals & SQL Views
 ## 📊 Dashboard Preview (5 Pages)
 
 **1. Executive Overview**
-  ![Executive Overview](docs/dashboards/1. executive overview.png)
+  https://github.com/Andrey-Silva-Data/end-to-end-ecommerce-olist/blob/main/docs/dashboard/1.%20executive%20overview.png
 
 Built in **Power BI Desktop** using a custom 16:9 layout, Navy Blue (`#112D4E`) and Vibrant Orange (`#F26419`) palette, and pre-calculated SQL views from the `dw_en` schema.
 
