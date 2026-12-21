@@ -26,7 +26,8 @@ End-to-end Data Engineering, Analytics Engineering, and Business Intelligence pr
                                                     │
                                                     ▼
                                       [Power BI (5-Page Dashboard)]
-
+```
+---
 
 Bronze Layer (Single Source of Truth): Raw Olist datasets stored in AWS S3 using boto3 and IAM access control (andrey-end-to-end-ecommerce).
 ---
@@ -54,7 +55,7 @@ Page,Focus,Key Visuals & SQL Views
 2. Commercial & Seasonality,Revenue trends & ordering patterns,"Monthly performance, order status summary, seasonality & weekday patterns"
 
 
-3. Category & Financial,Product mix & payment behavior,"Top ca
+3. Category & Financial,Product mix & payment behavior,"Top category"
 
 
 4. Customer & Geography,Regional concentration & retention,"Brazil choropleth map (vw_cli_regional_performance), customer retention summary"
