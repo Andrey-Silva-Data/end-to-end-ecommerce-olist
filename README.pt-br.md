@@ -40,7 +40,8 @@ Camada Gold (Data Warehouse): Star Schema modelado no Neon Serverless PostgreSQL
 Camada Semântica / Analítica: Views SQL pré-calculadas para manter as medidas DAX limpas, rápidas e de fácil manutenção.
 
 ---
-🛠️ Stack Tecnológica
+
+## 🛠️ Stack Tecnológica
 
 Linguagens: Python, SQL, DAX
 
@@ -52,7 +53,9 @@ BI e Visualização: Power BI Desktop (UI 16:9 customizada, Azul-Marinho #112D4E
 
 Ferramentas de Desenvolvimento: VS Code, Jupyter Notebooks, Git / GitHub
 
-Página,Foco,Principais Visuais e Views SQL
+---
+
+## Principais Visuais e Views SQL
 
 1. Executive Overview,KPIs executivos e saúde do negócio,"5 KPI Cards (dw_en.vw_kpi_executive_cards), Sales Trend, Top 5 Categories, Payment Methods, Annual Revenue & YoY Growth, Mapa do Brasil por Estado, Delivery Delay Impact"
 
@@ -69,6 +72,7 @@ Página,Foco,Principais Visuais e Views SQL
 5. Logistics & Satisfaction,SLA de entrega e avaliações de clientes,"Detalhamento de SLA por rota, SLA de despacho do vendedor vs. volume, On-Time Delivery %, CSAT e impacto na nota de avaliação"
 
 **1. Executive Overview**
+
 ![Executive Overview](docs/dashboard/1.%20executive%20overview.png)
 
 Desenvolvido no Power BI Desktop com layout customizado 16:9, paleta Azul-Marinho (#112D4E) e Laranja Vibrante (#F26419), e views SQL pré-calculadas do schema dw_en.
@@ -102,6 +106,7 @@ Auditoria de KPIs Comerciais (vw_audit_comercial)
   ![Commercial KPIs Audit](docs/audits/1_views_audit_comercial.png)
 
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Sales).
+
 ---
 
 Auditoria de KPIs de Clientes (vw_audit_customer)
@@ -110,33 +115,51 @@ Auditoria de KPIs de Clientes (vw_audit_customer)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Customers).
 
 ---
+
 Auditoria de KPIs de Categorias e Produtos (vw_audit_category_product)
  **Category and Product KPIs Audit (`vw_audit_category_product`)**
   ![Category and Product KPIs Audit](docs/audits/3_views_audit_category_products.png)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Category_products).
+
 ---
+
 Auditoria de KPIs Logísticos (vw_audit_logistics)
 **Logistics KPIs Audit (`vw_audit_logistics`)**
   ![Logistics KPIs Audit](docs/audits/4_views_audit_logistics.png)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Logistics).
+
 ---
+
 Auditoria de KPIs Financeiros (vw_audit_financial)
 **Financial KPIs Audit (`vw_audit_financial`)**
   ![Financial KPIs Audit](docs/audits/5_views_audit_Financal.png)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Financial).
+
 ---
+
 Auditoria de KPIs de Avaliações (vw_audit_review)
 **Review KPIs Audit (`vw_audit_review`)**
   ![Review KPIs Audit](docs/audits/6_views_audit_review.png)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Reviews).
+
 ---
+
 Auditoria de KPIs da Área Estratégica (vw_audit_Estrategic_Area)
  **Strategic Area KPIs Audit (`vw_audit_Estrategic_Area`)**
   ![Strategic Area KPIs Audit](docs/audits/7_views_audit_Estrategic_Area.png)
 Auditoria de reconciliação contábil entre a tabela fato (fact_sales) e as views da camada analítica, comprovando 0% de perda ou duplicação (fan-out) nos cruzamentos dimensionais (Estrategic_Area).
+
 ---
-💡 Principais Insights de Negócio
+
+## 💡 Principais Insights de Negócio
+
 GMV e Volume: R$ 15,42 Mi em GMV Total ao longo de ~96 mil pedidos entregues, com Ticket Médio (AOV) de R$ 137,04.
+
+
 SLA Logístico: Taxa de entrega no prazo (On-Time Delivery) de 93,23%; atrasos nas entregas derrubam significativamente a nota média de avaliação dos clientes (média geral de 4,09).
+
+
 Concentração Geográfica: Forte concentração de receita no Sudeste do Brasil (especialmente São Paulo), enquanto rotas do Norte/Nordeste apresentam maior razão frete/preço e tempos de trânsito mais longos.
+
+
 Pagamentos: Cartões de crédito dominam o valor total pago e o volume de transações, impulsionando compras parceladas.

@@ -132,14 +132,12 @@ All analytical views in the `dw_en` schema were audited via **DBeaver** and **Py
 
 GMV & Volume: R$ 15.42M in Total GMV across ~96K delivered orders, with an Average Order Value (AOV) of R$ 137.04.
 
----
+
 Logistics SLA: 93.23% On-Time Delivery rate; delivery delays significantly drop the average customer review score (overall 4.09).
 
----
 
 Geographic Concentration: Strong revenue concentration in Southeast Brazil (especially São Paulo), while North/Northeast routes show higher freight-to-price ratios and longer transit times.
 
----
 
 Payments: Credit cards dominate total paid value and transaction volume, driving installment-based purchases.
 
