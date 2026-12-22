@@ -36,18 +36,19 @@ Transformation & Enrichment (ETL): Built in Python (pandas, SQLAlchemy, psycopg)
 Gold Layer (Data Warehouse): Star Schema modeled in Neon Serverless PostgreSQL, audited via DBeaver and Python. Structured with Fact tables (fato_vendas, fato_pagamentos, fato_avaliacoes) and Dimensions, plus an English-translated analytical schema (dw_en).
 ---
 Semantic / Analytical Layer: Pre-calculated SQL views to keep DAX measures clean, fast, and maintainable.
-
+---
 🛠️ Tech Stack
+
 Languages: Python, SQL, DAX
 Data Engineering: Pandas, SQLAlchemy, psycopg, boto3, ViaCEP API
 Cloud & Database: AWS S3, Neon Serverless PostgreSQL, DBeaver
 BI & Visualization: Power BI Desktop (Custom 16:9 UI, Navy Blue #112D4E & Vibrant Orange #F26419)
 Dev Tools: VS Code, Jupyter Notebooks, Git / GitHub
-
+---
 📊 Dashboard Structure (5 Pages)
 
 
-Page,Focus,Key Visuals & SQL Views
+Page, Focus, Key Visuals & SQL Views
 
 1. Executive Overview,High-level KPIs & business health,"5 KPI Cards (dw_en.vw_kpi_executive_cards), Sales Trend, Top 5 Categories, Payment Methods, Annual Revenue & YoY Growth, Brazil State Map, Delivery Delay Impact"
 
@@ -97,27 +98,27 @@ All analytical views in the `dw_en` schema were audited via **DBeaver** and **Py
 **Commercial KPIs Audit (`vw_audit_comercial`)**
   ![Commercial KPIs Audit](docs/audits/1_views_audit_comercial.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Sales).
-
+---
   **Customer KPIs Audit (`vw_audit_customer`)**
   ![Customer KPIs Audit](docs/audits/2_views_audit_customers.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Customers).
-
+---
   **Category and Product KPIs Audit (`vw_audit_category_product`)**
   ![Category and Product KPIs Audit](docs/audits/3_views_audit_category_products.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Category_products).
-
+---
   **Logistics KPIs Audit (`vw_audit_logistics`)**
   ![Logistics KPIs Audit](docs/audits/4_views_audit_logistics.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Logistics).
-
+---
   **Financial KPIs Audit (`vw_audit_financial`)**
   ![Financial KPIs Audit](docs/audits/5_views_audit_Financal.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Financial).
-
+---
   **Review KPIs Audit (`vw_audit_review`)**
   ![Review KPIs Audit](docs/audits/6_views_audit_review.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Reviews).
-
+---
   **Strategic Area KPIs Audit (`vw_audit_Estrategic_Area`)**
   ![Strategic Area KPIs Audit](docs/audits/7_views_audit_Estrategic_Area.png)
   Accounting reconciliation audit between the fact table (fact_sales) and the analytical layer views, proving 0% loss or duplication (fan-out) in the dimensional joins (Estrategic_Area).
@@ -137,12 +138,19 @@ Payments: Credit cards dominate total paid value and transaction volume, driving
 ---
 
 📂 Repository Structure
+
 ├── notebooks/          # ETL & auditing notebooks (Python)
+
 ├── sql/                # DDL, Star Schema & analytical views (dw_en)
+
 ├── dashboard/          # Power BI (.pbix) & custom SVG/theme assets
+
 ├── docs/               # Dashboard screenshots & architecture diagrams
+
 ├── .gitignore
+
 ├── README.md           # English documentation
+
 └── README.pt-br.md     # Portuguese documentation
 
 
