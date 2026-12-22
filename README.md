@@ -37,15 +37,17 @@ Gold Layer (Data Warehouse): Star Schema modeled in Neon Serverless PostgreSQL, 
 ---
 Semantic / Analytical Layer: Pre-calculated SQL views to keep DAX measures clean, fast, and maintainable.
 ---
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 Languages: Python, SQL, DAX
 Data Engineering: Pandas, SQLAlchemy, psycopg, boto3, ViaCEP API
 Cloud & Database: AWS S3, Neon Serverless PostgreSQL, DBeaver
 BI & Visualization: Power BI Desktop (Custom 16:9 UI, Navy Blue #112D4E & Vibrant Orange #F26419)
 Dev Tools: VS Code, Jupyter Notebooks, Git / GitHub
+
 ---
-📊 Dashboard Structure (5 Pages)
+
+## 📊 Dashboard Structure (5 Pages)
 
 
 Page, Focus, Key Visuals & SQL Views
@@ -126,18 +128,24 @@ All analytical views in the `dw_en` schema were audited via **DBeaver** and **Py
 </details>
 
 ---
-💡 Key Business Insights
+## 💡 Key Business Insights
 
 GMV & Volume: R$ 15.42M in Total GMV across ~96K delivered orders, with an Average Order Value (AOV) of R$ 137.04.
+
 ---
 Logistics SLA: 93.23% On-Time Delivery rate; delivery delays significantly drop the average customer review score (overall 4.09).
----
-Geographic Concentration: Strong revenue concentration in Southeast Brazil (especially São Paulo), while North/Northeast routes show higher freight-to-price ratios and longer transit times.
----
-Payments: Credit cards dominate total paid value and transaction volume, driving installment-based purchases.
+
 ---
 
-📂 Repository Structure
+Geographic Concentration: Strong revenue concentration in Southeast Brazil (especially São Paulo), while North/Northeast routes show higher freight-to-price ratios and longer transit times.
+
+---
+
+Payments: Credit cards dominate total paid value and transaction volume, driving installment-based purchases.
+
+---
+
+## 📂 Repository Structure
 
 ├── notebooks/          # ETL & auditing notebooks (Python)
 
