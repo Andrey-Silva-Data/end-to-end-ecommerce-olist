@@ -161,6 +161,8 @@ Geographic Concentration: Strong revenue concentration in Southeast Brazil (espe
 
 Payments: Credit cards dominate total paid value and transaction volume, driving installment-based purchases.
 
+---
+
 ## 📖 Executive Storytelling & Business Insights
 
 ### 1. The Commercial Engine: Scale, Cadence & Category Mix

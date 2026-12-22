@@ -164,6 +164,7 @@ Concentração Geográfica: Forte concentração de receita no Sudeste do Brasil
 
 Pagamentos: Cartões de crédito dominam o valor total pago e o volume de transações, impulsionando compras parceladas.
 
+---
 
 ## 📖 Storytelling Executivo e Insights de Negócio
 
