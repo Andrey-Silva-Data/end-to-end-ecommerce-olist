@@ -31,15 +31,12 @@ End-to-end Data Engineering, Analytics Engineering, and Business Intelligence pr
 
 Bronze Layer (Single Source of Truth): Raw Olist datasets stored in AWS S3 using boto3 and IAM access control (andrey-end-to-end-ecommerce).
 
----
 
 Transformation & Enrichment (ETL): Built in Python (pandas, SQLAlchemy, psycopg) inside VS Code with isolated virtual environments (venv). Includes data cleaning, deduplication, merge validation, SSL handling, and ViaCEP API integration to enrich missing ZIP codes (CEPs).
 
----
 
 Gold Layer (Data Warehouse): Star Schema modeled in Neon Serverless PostgreSQL, audited via DBeaver and Python. Structured with Fact tables (fato_vendas, fato_pagamentos, fato_avaliacoes) and Dimensions, plus an English-translated analytical schema (dw_en).
 
----
 
 Semantic / Analytical Layer: Pre-calculated SQL views to keep DAX measures clean, fast, and maintainable.
 
@@ -60,7 +57,6 @@ Dev Tools: VS Code, Jupyter Notebooks, Git / GitHub
 ---
 
 ## 📊 Dashboard Structure (5 Pages)
-
 
 ## Key Visuals & SQL Views
 
