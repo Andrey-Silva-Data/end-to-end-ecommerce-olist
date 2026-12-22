@@ -165,6 +165,48 @@ Concentração Geográfica: Forte concentração de receita no Sudeste do Brasil
 Pagamentos: Cartões de crédito dominam o valor total pago e o volume de transações, impulsionando compras parceladas.
 
 
+## 📖 Storytelling Executivo e Insights de Negócio
+
+
+### 1. Motor Comercial: Escala, Cadência e Mix de Categorias
+
+* **Gancho de Negócio:** A Olist opera em escala relevante de marketplace (**R$ 15,42 Mi de GMV Total**, **~96 mil pedidos entregues** e **Ticket Médio de R$ 137,04**), mas a tração de receita depende fortemente de janela temporal, afinidade por categoria e parcelamento.
+
+* **Evidência nos Gráficos:**
+
+  * **Volume e Mix:** As categorias mais vendidas são lideradas por **Relógios e Presentes**, **Utilidades Domésticas** e **Telefonia**, com o **cartão de crédito** dominando o valor total pago e o volume de transações.
+
+  * **Sazonalidade e Cadência (Página 2):** A receita atinge o pico no **outono**, seguido pelo **inverno**. O comportamento de compra segue um ritmo semanal claro: **segunda-feira** lidera (puxada por **Beleza**), seguida por **terça** (**Relógios e Presentes**), **quarta-feira** (**Cama, Mesa e Banho**), com a **terça** voltando a se destacar em **Esporte e Lazer**.
+
+* **Leitura Contábil / Operacional:** Combinar categorias de maior tíquete/presente com parcelamento sustenta a conversão, enquanto concentrar verba de mídia no outono/inverno e nos picos por dia da semana eleva o retorno sobre o investimento.
+
+* **Recomendação Acionável:** Sincronizar campanhas, CRM e cobertura de estoque dos sellers com a matriz dia-categoria (Beleza na segunda, Relógios/Presentes e Esporte/Lazer na terça, Cama/Mesa/Banho na quarta) antes do outono e do inverno.
+
+### 2. Gravidade Geográfica vs. Fricção Logística
+
+* **Gancho de Negócio:** A receita é fortemente concentrada no eixo Sudeste, evidenciando o dilema clássico do e-commerce brasileiro entre **densidade de vendas** e **economia do frete**.
+
+* **Evidência nos Gráficos:**
+
+  * **Núcleo de Receita:** **São Paulo**, **Rio de Janeiro** e **Minas Gerais** concentram a maior contribuição de receita.
+
+  * **Prazo e Frete:** Dos **~97 mil pedidos**, **95,01%** ficaram dentro do prazo operacional (com **93,23%** de On-Time Delivery no recorte executivo), registrando **2,78 dias** de despacho médio e **8,61 dias** de trânsito médio (**11,4 dias** no total). Rotas do **Norte e Nordeste** acumulam maior razão frete/preço e prazos mais longos.
+
+* **Leitura Contábil / Operacional:** Razão frete/preço elevada pressiona a margem de contribuição em rotas longas, e a conciliação entre fato e views analíticas garante que gargalos de SLA não sejam distorcidos por duplicação (*fan-out*).
+
+* **Recomendação Acionável:** Avaliar estratégias de estoque regionalizado ou subsídio seletivo de frete para Norte/Nordeste em categorias de maior margem (como Relógios e Presentes e Telefonia) para preservar a margem unitária.
+
+### 3. Satisfação do Cliente: Encurtando a Distância para a Meta de 4,5
+
+* **Gancho de Negócio:** Atrasos na entrega funcionam como o principal vetor de desgaste reputacional, convertendo falhas operacionais em queda de nota.
+
+* **Evidência nos Gráficos:** A avaliação média situa-se entre **4,09 e 4,16**, abaixo da meta de **4,5**; atrasos derrubam de forma expressiva a nota média mesmo com percentuais elevados de entrega no prazo.
+
+* **Leitura Contábil / Operacional:** Atuar no tempo de despacho dos sellers (**2,78 dias** em média) tende a ser a alavanca de menor custo para estabilizar avaliações antes de renegociar contratos de transportadoras.
+
+* **Recomendação Acionável:** Monitorar SLAs de expedição por seller, antecipar alertas de prazo em rotas Norte/Nordeste e auditar coortes de atraso para fechar o gap de **~0,34 a 0,41 ponto** rumo à meta de **4,5**.
+
+
 ## 📂 Repository Structure
 
 

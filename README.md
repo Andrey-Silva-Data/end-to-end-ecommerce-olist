@@ -161,6 +161,46 @@ Geographic Concentration: Strong revenue concentration in Southeast Brazil (espe
 
 Payments: Credit cards dominate total paid value and transaction volume, driving installment-based purchases.
 
+## 📖 Executive Storytelling & Business Insights
+
+### 1. The Commercial Engine: Scale, Cadence & Category Mix
+
+* **Business Hook:** Olist operates at substantial marketplace scale (**R$ 15.42M in Total GMV**, **~96K delivered orders**, and a **R$ 137.04 AOV**), yet revenue momentum depends heavily on timing, category affinity, and installment-friendly checkout.
+
+* **Dashboard Evidence:**
+
+  * **Demand & Mix:** Top-selling categories are led by **Watches & Gifts**, **Housewares**, and **Telephony**, while credit cards anchor both total paid value and transaction volume.
+
+  * **Seasonality & Cadence (Page 2):** Revenue peaks in **Autumn**, followed by **Winter**. Purchase behavior follows a clear weekday rhythm: **Monday** leads overall (driven by **Beauty**), followed by **Tuesday** (**Watches & Gifts**), **Wednesday** (**Bed, Bath & Table**), with **Tuesday** re-emerging as a secondary peak for **Sports & Leisure**.
+
+* **Accounting & Operational Lens:** Pairing high-ticket/gift categories with credit card installments protects conversion, while concentrating promotional budgets around Autumn/Winter and early-week category spikes improves campaign ROAS.
+
+* **Actionable Recommendation:** Align CRM triggers, paid media bids, and seller inventory stocking to the weekday-category matrix (Beauty on Mondays, Watches/Gifts & Sports/Leisure on Tuesdays, Home/Bed-Bath on Wednesdays) ahead of Autumn/Winter.
+
+### 2. Geographic Gravity vs. Logistics Friction
+
+* **Business Hook:** Growth is structurally skewed toward the Southeast core, exposing a classic Brazilian e-commerce trade-off between **revenue density** and **last-mile economics**.
+
+* **Dashboard Evidence:**
+
+  * **Revenue Core:** **São Paulo**, **Rio de Janeiro**, and **Minas Gerais** drive the largest share of revenue.
+
+  * **Fulfillment & Freight Gap:** Across **~97K orders**, **95.01%** met the operational on-time mark (with **93.23%** On-Time Delivery on the executive SLA view), averaging **2.78 days** to dispatch and **8.61 days** in transit (**11.4 days** total). North and Northeast corridors suffer higher freight-to-price ratios and longer transit times.
+
+* **Accounting & Operational Lens:** Elevated freight-to-price ratios compress contribution margin on long-haul orders, and reconciliation between fact tables and analytical views ensures SLA variances are not masked by join duplication.
+
+* **Actionable Recommendation:** Deploy regional fulfillment/stocking nodes or hybrid freight subsidies for North/Northeast lanes on high-margin categories (e.g., Watches & Gifts, Telephony) to protect unit economics.
+
+### 3. Customer Satisfaction: Closing the Gap to the 4.50 Target
+
+* **Business Hook:** Delivery delays act as the primary drag on marketplace reputation, turning operational slippages into measurable rating erosion.
+
+* **Dashboard Evidence:** Overall customer satisfaction sits at **4.09–4.16**, trailing the **4.50 target**; late deliveries sharply depress review scores even when baseline on-time performance looks healthy.
+
+* **Accounting & Operational Lens:** Protecting seller dispatch speed (**2.78 days** average) is the lowest-cost lever to stabilize review scores before paying for carrier upgrades.
+
+* **Actionable Recommendation:** Enforce stricter seller dispatch SLAs, proactively communicate revised ETAs on North/Northeast shipments, and audit late-order cohorts by carrier to close the **~0.34–0.41 rating gap** toward **4.50**.
+
 ---
 
 ## 📂 Repository Structure
