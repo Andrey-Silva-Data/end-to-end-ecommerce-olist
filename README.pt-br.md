@@ -95,7 +95,7 @@ Desenvolvido no Power BI Desktop com layout customizado 16:9, paleta Azul-Marinh
 
 </details>
 
-🔍 Qualidade de Dados e Auditoria das Views SQL
+## 🔍 Qualidade de Dados e Auditoria das Views SQL
 
 Todas as views analíticas do schema dw_en foram auditadas via DBeaver e Python para validar contagem de registros, tratamento de nulos e precisão das métricas antes da conexão com o Power BI.
 
@@ -163,3 +163,21 @@ Concentração Geográfica: Forte concentração de receita no Sudeste do Brasil
 
 
 Pagamentos: Cartões de crédito dominam o valor total pago e o volume de transações, impulsionando compras parceladas.
+
+
+## 📂 Repository Structure
+
+
+├── notebooks/          # ETL & auditing notebooks (Python)
+
+├── sql/                # DDL, Star Schema & analytical views (dw_en)
+
+├── dashboard/          # Power BI (.pbix) & custom SVG/theme assets
+
+├── docs/               # Dashboard screenshots & architecture diagrams
+
+├── .gitignore
+
+├── README.md           # English documentation
+
+└── README.pt-br.md     # Portuguese documentation
